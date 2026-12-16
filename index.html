@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ONLINE ARENA 8</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #101525;
+  color: white;
+  font-family: monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  width: 90%;
+  max-width: 600px;
+  padding: 30px 15px;
+}
+
+h1 {
+  font-size: clamp(35px, 8vw, 60px);
+  color: #65d9ff;
+  text-shadow: 4px 4px #344c91;
+}
+
+.subtitle {
+  color: #aabbdc;
+  margin-bottom: 40px;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  margin: 15px 0;
+  border: 2px solid #65d9ff;
+  background: #202e4c;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+button:active {
+  background: #416b9b;
+}
+
+button:hover {
+  background: #304d75;
+}
+
+#message {
+  color: #65d9ff;
+  margin-top: 25px;
+  min-height: 25px;
+}
+
+footer {
+  margin-top: 45px;
+  color: #687b9c;
+  font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>ONLINE ARENA 8</h1>
+
+  <p class="subtitle">
+    MAGIC BATTLE ROYALE
+  </p>
+
+  <button onclick="startGame('single')">
+    SINGLE PLAYER
+  </button>
+
+  <button onclick="startGame('multi')">
+    MULTIPLAYER
+  </button>
+
+  <button onclick="showSettings()">
+    SETTINGS
+  </button>
+
+  <p id="message">
+    마지막까지 살아남아라!
+  </p>
+
+  <footer>
+    ONLINE ARENA 8 © 2026
+  </footer>
+
+</div>
+
+<script>
+function startGame(mode) {
+  const message = document.getElementById("message");
+
+  if (mode === "single") {
+    message.textContent =
+      "싱글플레이 모드는 개발 준비 중입니다.";
+  }
+
+  if (mode === "multi") {
+    message.textContent =
+      "멀티플레이 서버 연결 준비 중입니다.";
+  }
+}
+
+function showSettings() {
+  document.getElementById("message").textContent =
+    "설정 메뉴는 다음 업데이트에서 추가됩니다.";
+}
+</script>
+
+</body>
+</html>
